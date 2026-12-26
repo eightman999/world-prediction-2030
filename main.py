@@ -3,8 +3,8 @@ import os
 OUTPUT_DIR = os.environ.get("OUTPUT_DIR", "/output")
 ENTRY_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
 ENTRY_TEXT = (
-    "By 2030, your fridge will order the milk, judge your life choices, "
-    "and leave you a one-star review as a roommate."
+    "In 2030, meetings will be attended by everyone's AI doubles while "
+    "the actual humans finally take the nap they scheduled back in 2026."
 )
 
 
